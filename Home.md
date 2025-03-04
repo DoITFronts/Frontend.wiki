@@ -29,5 +29,3 @@
    2. 개발 진행률 (깃허브, 지라 간트 차트 활용)
    3. 남은 작업
 ## [4. 트러블 슈팅 사례](https://github.com/DoITFronts/Frontend/wiki/4.-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%E2%80%90-1.-MSW%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%96%88%EB%8A%94%EB%8D%B0-API-%EC%9A%94%EC%B2%AD%EC%9D%B4-%EC%95%88-%EA%B0%80%EA%B1%B0%EB%82%98-%EC%9D%91%EB%8B%B5%EC%9D%B4-%EB%8A%90%EB%A6%B4-%EB%95%8C)
-
-## [5. 성능 개선 적용]

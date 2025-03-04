@@ -1,7 +1,7 @@
 ## [1. 프로젝트 소개](https://github.com/DoITFronts/Frontend/wiki/0.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
    1. 프로젝트 목표
    2. 기술 스택
-## 2. 현재까지 진행된 작업
+## [2. 현재까지 진행된 작업](https://github.com/DoITFronts/Frontend/wiki/1.-%ED%98%84%EC%9E%AC%EA%B9%8C%EC%A7%80-%EC%A7%84%ED%96%89%EB%90%9C-%EC%9E%91%EC%97%85)
    1. 완료된 주요 기능 (GIF 및 코드 개선점 포함)
    2. 트러블 슈팅 & 해결 과정
 ## 3. 현재 진행 상황 및 일정 관리

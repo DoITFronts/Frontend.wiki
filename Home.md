@@ -4,7 +4,7 @@
 <table align="center">
  <tr>
     <td align="center"><a href="https://github.com/xeunnie"><img src="https://github.com/user-attachments/assets/2d6bc2bc-e314-427c-bf3c-d4ed98a1686c" width="150px;" height="170px" alt="">
-    <td align="center"><a href="https://github.com/Ocean423"><img src="https://github.com/user-attachments/assets/0199fc60-0920-43cd-9718-8f68e741f4df" width="150px;" height="155px" alt="">
+    <td align="center"><a href="https://github.com/Ocean423"><img src="https://github.com/user-attachments/assets/d8252221-2c95-4e41-a23f-63f0c329588c" width="150px;" height="153px" alt="">
     <td align="center"><a href="https://github.com/Oh-hong"><img src="https://github.com/user-attachments/assets/31cc6fbe-bee0-479a-98c3-257b3b22277a" width="150px;" alt="">
     <td align="center"><a href="https://github.com/siggu"><img src="https://avatars.githubusercontent.com/u/106001755?v=4" width="150px;" alt="">
   </tr>

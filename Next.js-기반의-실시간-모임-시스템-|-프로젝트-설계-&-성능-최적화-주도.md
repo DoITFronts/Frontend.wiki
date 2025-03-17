@@ -76,11 +76,12 @@
 ### ✅ GitHub PR 리뷰 & 브랜치 전략
 
 - **GitHub Flow**를 적용하여 `feature/*`, `fix/*`, `hotfix/*` 등 **역할에 맞는 브랜치 분리**
-    - 깃 캡쳐 이미지 넣으면 될듯(이거 내가 줄껭)
+    - 깃 캡쳐 이미지 넣으면 될듯
 - PR 템플릿을 활용하여 **명확한 코드 리뷰 기준 수립**
 - **ESLint & Prettier 설정 공유** → 코드 스타일 일관성 유지
 <details>
  <summary> 📸 스크린샷 </summary>
+ <h1>PR 템플릿</h1>
  <img width="649" alt="image" src="https://github.com/user-attachments/assets/7aa3d73c-9adf-455a-ba33-63004d170790" />
 </details>
 

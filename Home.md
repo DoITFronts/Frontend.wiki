@@ -26,12 +26,23 @@
 
 
 ## [1. 프로젝트 개요](https://github.com/DoITFronts/Frontend/wiki/0.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+* 프로젝트 소개
+* 프로젝트 목표
+* 주요 기능
+* URL
 
 ## [2. 기술 스택 및 기능 시연](https://github.com/DoITFronts/Frontend/wiki/02.-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EC%8B%9C%EC%97%B0-(Tech-Stack-&-Feature-Demo))
+* 기술 스택 & 아키텍처
+* 기능 시연
 
 ## [3. 프로젝트 관리 및 협업]()
+* 애자일 스프린트 & 일정 관리
+* GitHub PR 리뷰 & 브랜치 전략
 
 ## [4. 성능 최적화 및 데이터 최적화](https://github.com/DoITFronts/Frontend/wiki/04.-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B5%9C%EC%A0%81%ED%99%94)
+* 상태 관리 및 API 최적화
+* 로딩 성능 개선 (이미지 & 폰트 최적화)
+* SEO 최적화 및 SSR 활용
 
 ## [5. 유지보수성 향상 및 접근성 개선](https://github.com/DoITFronts/Frontend/wiki/05.-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%EC%84%B1-%ED%96%A5%EC%83%81-%EB%B0%8F-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%9C%EC%84%A0)
 * 패럴라우팅 적용

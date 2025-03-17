@@ -16,13 +16,6 @@
   </tr>
   </table>
 
-# **Next.js 기반의 실시간 모임 시스템 | 프로젝트 설계 & 성능 최적화 주도**
-
-<h2> 📌 배경: 왜 이 프로젝트를 시작했는가? </h2>
-모임을 쉽고 빠르게 관리할 수 있는 실시간 시스템이 필요. <br/>
-기존의 모임 서비스들은 **느린 속도, 유지보수 어려움, 모바일 UX 부족** 등의 문제가 있었고, 이를 해결하기 위해 이 프로젝트를 기획
-
-
 ## [1. 프로젝트 개요](https://github.com/DoITFronts/Frontend/wiki/0.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 * 프로젝트 소개
 * 프로젝트 목표
@@ -59,6 +52,8 @@
 * PWA & MSW 충돌 해결 과정
 
 ## [9. 테스트 & 배포 안정성 강화](https://github.com/DoITFronts/Frontend/wiki/09.-%ED%85%8C%EC%8A%A4%ED%8A%B8-&-%EB%B0%B0%ED%8F%AC-%EC%95%88%EC%A0%95%EC%84%B1-%EA%B0%95%ED%99%94-(Testing-&-Deployment))
+* 자동화된 테스트 환경 구축
+* 배포 자동화 & Netlify + CircleCI 활용
 
 ## [10. 트러블 슈팅](https://github.com/DoITFronts/Frontend/wiki/10.-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%28Troubleshooting%29/_edit)
 * SSR + MSW 문제 해결

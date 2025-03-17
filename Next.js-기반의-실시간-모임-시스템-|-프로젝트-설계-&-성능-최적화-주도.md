@@ -56,9 +56,10 @@
  <br/>
  <img src="https://img.shields.io/badge/CircleCI-343434?style=flat&logo=CircleCI&logoColor=white">
  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat&logo=Sentry&logoColor=white">
-<br/>
-
+ <br/>
 </div>
+
+<br/>
 
 # 2. 프로젝트 관리
 ### 📌 지라(Jira) + 깃허브(GitHub) + 노션(Notion) 협업 체계 구축
@@ -67,12 +68,22 @@
 - 주 단위 스프린트로 **업무 분배 및 진행 상황 가시화**
 - 태스크를 작은 단위로 쪼개고, **우선순위를 조정하여 효율적인 개발 진행**
 
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/1b947d58-efee-4260-9798-5b3e0fa71c38" />
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/84424a53-e075-4135-ab9b-bc4814525809" />
+
+
 ### ✅ GitHub PR 리뷰 & 브랜치 전략
 
-- **GitHub Flow**를 적용하여 feature/*, fix/*, hotfix/* 등 **역할에 맞는 브랜치 분리**
+- **GitHub Flow**를 적용하여 `feature/*`, `fix/*`, `hotfix/*` 등 **역할에 맞는 브랜치 분리**
     - 깃 캡쳐 이미지 넣으면 될듯(이거 내가 줄껭)
 - PR 템플릿을 활용하여 **명확한 코드 리뷰 기준 수립**
 - **ESLint & Prettier 설정 공유** → 코드 스타일 일관성 유지
+<details>
+ <summary> 📸 스크린샷 </summary>
+ <img width="649" alt="image" src="https://github.com/user-attachments/assets/7aa3d73c-9adf-455a-ba33-63004d170790" />
+</details>
+
 
 ### ✅ Notion을 활용한 협업 문서화
 
@@ -84,6 +95,8 @@
 - **“이전 코드 vs 개선된 코드” 비교 문서화** → 리팩토링 방향성을 팀원과 공유
 - **멘토님과의 미팅 내용 기록** → 기술 피드백을 적용하며 개선 방향 지속 반영
 - **백엔드 및 디자이너와 협업 기록** → API 명세, UI/UX 개선 사항을 문서화하여 원활한 협업 진행
-    - 노션 캡쳐 이미지
 
-## 3.프로젝트 설계 & 최적화 주도
+<details>
+ <summary> 📸 스크린샷 </summary> </li>
+ <img width="800" alt="image" src="https://github.com/user-attachments/assets/71174c91-24d3-47f6-8e77-d318a0df30bd" />
+</details>
